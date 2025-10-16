@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 소수점 이동 계산기",
+  "description": "An interactive web application for students to visually learn how multiplying or dividing by powers of 10 shifts the decimal point. Uses animations and clear visual cues to make the concept easy to understand.",
+  "requestFramePermissions": []
+}
